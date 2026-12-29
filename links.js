@@ -9,9 +9,18 @@ const page = {
   // Leave it as "" to show your first initial instead.
   photo: "",
 
+  // Small round icons under your bio. The logos folder has Instagram, TikTok, YouTube, GitHub and X.
+  // To use another, put its file in that folder. Delete the lines you don't want.
+  socials: [
+    { name: "Instagram", url: "https://instagram.com", logo: "logos/instagram.svg" },
+    { name: "TikTok", url: "https://tiktok.com", logo: "logos/tiktok.svg" },
+    { name: "YouTube", url: "https://youtube.com", logo: "logos/youtube.svg" },
+  ],
+
+  // Your buttons. logo and colour are optional. Without a colour, a button uses the colours below.
   links: [
     { title: "My website", url: "https://example.com" },
-    { title: "My latest video", url: "https://example.com/video" },
+    { title: "My latest video", url: "https://example.com/video", logo: "logos/youtube.svg", colour: "#FFD23F" },
 
     // If you earn money from a link, add ad: true. It puts a clear "Ad" label on it.
     { title: "The camera I use", url: "https://example.com/camera", ad: true },

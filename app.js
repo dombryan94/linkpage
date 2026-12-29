@@ -25,9 +25,39 @@ if (page.photo) {
   el("photo").setAttribute("aria-hidden", "true");
 }
 
+// Black or white, whichever is easier to read on a #RRGGBB colour.
+function readableOn(colour) {
+  const [r, g, b] = [1, 3, 5].map((i) => {
+    const c = parseInt(colour.slice(i, i + 2), 16) / 255;
+    return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.179 ? "#000000" : "#FFFFFF";
+}
+
+function logoImage(file) {
+  const img = document.createElement("img");
+  img.className = file.endsWith(".svg") ? "logo line" : "logo";
+  img.src = file;
+  img.alt = "";
+  return img;
+}
+
+for (const social of page.socials) {
+  const a = document.createElement("a");
+  a.href = social.url;
+  a.setAttribute("aria-label", social.name);
+  a.append(logoImage(social.logo));
+  el("socials").append(a);
+}
+
 for (const link of page.links) {
   const a = document.createElement("a");
   a.href = link.url;
+  if (link.colour) {
+    a.style.setProperty("--button", link.colour);
+    a.style.setProperty("--button-text", readableOn(link.colour));
+  }
+  if (link.logo) a.append(logoImage(link.logo));
   if (link.ad) {
     const label = document.createElement("span");
     label.className = "ad";
