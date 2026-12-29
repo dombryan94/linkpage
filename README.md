@@ -9,7 +9,8 @@ Your own link in bio page. Free, no sign-up, no logo to pay to remove.
 1. Click **Code**, then **Download ZIP**, and unzip it.
 2. Open `links.js` in any text editor. Change the name, bio, links and colours.
 3. Put your photo in the folder and write its file name in `links.js`.
-4. Double-click `index.html` to see it.
+4. In `index.html`, change `My links` to your name. That's what shows when someone shares your page.
+5. Double-click `index.html` to see it.
 
 ## Put it online for free
 

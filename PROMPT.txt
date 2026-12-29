@@ -1,10 +1,10 @@
-Build me my own link in bio page, so I don't need Linktree. Ask me for my name, a one line bio, my photo, my links and my colours first.
+Build me my own link in bio page, so I don't need Linktree. First ask me for my name, a one line bio, my photo (use my initials if I don't have one), my links and my colours.
 
-- Plain HTML, CSS and JavaScript in one folder. No frameworks, no build step, no database.
-- Keep my name, bio, links and colours in one file called links.js, with comments, so I can change them without you.
+- Plain HTML, CSS and JavaScript in a new folder on my Desktop. No frameworks, build step or database.
+- Keep my name, bio, links and colours in one file called links.js, with comments, so I can change them myself.
 - It has to work when I double-click index.html.
-- Make it for phones first: big buttons, text that's easy to read against the background, and fast to load.
-- If I say a link earns me money, put a clear "Ad" label at the start of the button and a line above the links saying what it means.
+- Phones first: big buttons, easy to read colours, and shrink my photo so it loads fast.
+- If a link earns me money, start its button with a clear "Ad" label and add a line above the links explaining it.
 - No cookies or tracking unless I ask.
 
-When it's done, open it, take a screenshot at phone size, check every link, and show me. Then tell me step by step how to put it online free by dragging the folder into Cloudflare Pages, and how to add it to my Instagram bio.
+Then check every link and show me a phone size screenshot, saved outside the folder. Check Cloudflare's current docs and tell me step by step how to put the folder online free with drag and drop, how to update it later, and how to add it to my Instagram bio.
